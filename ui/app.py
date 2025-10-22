@@ -4,7 +4,7 @@ import pandas as pd
 from typing import List, Dict, Any
 
 # --- Configuration ---
-BACKEND_URL = "http://127.0.0.1:8000"
+BACKEND_URL = "https://chat-replier-backend.onrender.com"
 API_GENERATE = f"{BACKEND_URL}/generate_reply"
 API_SAVE = f"{BACKEND_URL}/save_reply"
 API_HISTORY = f"{BACKEND_URL}/get_history"
