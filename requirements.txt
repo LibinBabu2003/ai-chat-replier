@@ -1,0 +1,11 @@
+transformers
+sentence-transformers
+faiss-cpu
+huggingface_hub
+pandas
+fastapi
+uvicorn
+streamlit
+requests
+torch
+google-generativeai

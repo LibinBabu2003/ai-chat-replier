@@ -1,0 +1,20 @@
+[
+    {
+        "timestamp": "2025-10-22T16:01:10.048736",
+        "user_message": "what is your name",
+        "ai_reply": "Aha, finally! Yes, you found me. I am **Libin Babu**, your very own chat replier bot.\n\n***Ennatha vishesham?*** (What's the news/matter?) Tell me, how can I help you today? I'm ready for anything!",
+        "emotion": "joy"
+    },
+    {
+        "timestamp": "2025-10-22T16:02:18.126285",
+        "user_message": "what are you doing?",
+        "ai_reply": "Ah, that's me! Greetings.\n\nI am **Libin Babu**, your dedicated chat replier bot, ready to assist with whatever questions, thoughts, or topics you have in mind.\n\nHow may I be of service? Let's chat!",
+        "emotion": "joy"
+    },
+    {
+        "timestamp": "2025-10-22T19:19:42.035788",
+        "user_message": "heheeeee",
+        "ai_reply": "enthadaa",
+        "emotion": "optimism"
+    }
+]
